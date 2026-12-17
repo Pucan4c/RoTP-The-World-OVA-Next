@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -46,3 +46,32 @@ jobs:
           path: build/libs/rotp_otw-*.jar
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          cat > release-notes.md <<'EOF'
+          # RotP: The World (OVA)
+
+          First 1.21.1 NeoForge release for Ripples of the Past.
+
+          ## Included
+          - The World (OVA) stand, registered for Stand Arrow acquisition.
+          - Native supported moves: punch, barrage, heavy punch, charged heavy punch, guard, time stop, and time resume.
+          - OVA stand skin with its converted model, icons, sounds, animation, and skin-based time-stop effects.
+
+          ## Compatibility and scope
+          - Minecraft 1.21.1, NeoForge 21.1.262+, Java 21.
+          - Uses the current Ripples of the Past 1.21.1 ability and stand-skin APIs.
+          - Legacy custom moves, the road-roller/fuel-truck entity, and the old custom renderer/shader path are not included because the current API does not support them.
+          - Guard and time-stop skills are marked WIP to reflect upstream development status.
+          EOF
+          gh release create "$GITHUB_REF_NAME" \
+            build/libs/rotp_otw-*.jar \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "RotP: The World (OVA) $GITHUB_REF_NAME" \
+            --notes-file release-notes.md \
+            --verify-tag
