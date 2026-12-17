@@ -56,17 +56,19 @@ jobs:
           cat > release-notes.md <<'EOF'
           # RotP: The World (OVA)
 
-          First 1.21.1 NeoForge release for Ripples of the Past.
+          The World (OVA) addon update for Ripples of the Past 1.21.1.
 
           ## Included
-          - The World (OVA) stand, registered for Stand Arrow acquisition.
-          - Native supported moves: punch, barrage, heavy punch, charged heavy punch, guard, time stop, and time resume.
-          - OVA stand skin with its converted model, icons, sounds, animation, and skin-based time-stop effects.
+          - The World (OVA), available from a Stand Arrow.
+          - Punch combo, barrage, heavy and charged punches, and finisher.
+          - RotP's grab system: hold a living target and attack it with punches, barrage, or a heavy punch; unlock a grab finisher with Stand EXP.
+          - Stand EXP skill tree with combo, finisher, grab, and time-stop progression.
+          - OVA model, icons, sounds, corrected humanoid animation rig, combat/grab/summon animations, and skin-based time-stop effects.
 
           ## Compatibility and scope
           - Minecraft 1.21.1, NeoForge 21.1.262+, Java 21.
           - Uses the current Ripples of the Past 1.21.1 ability and stand-skin APIs.
-          - Legacy custom moves, the road-roller/fuel-truck entity, and the old custom renderer/shader path are not included because the current API does not support them.
+          - Legacy custom moves, the road-roller/fuel-truck entity, and the old custom renderer/shader path remain excluded because the current API does not support them.
           - Guard and time-stop skills are marked WIP to reflect upstream development status.
           EOF
           gh release create "$GITHUB_REF_NAME" \

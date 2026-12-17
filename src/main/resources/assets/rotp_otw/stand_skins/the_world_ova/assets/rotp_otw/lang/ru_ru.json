@@ -1,0 +1,17 @@
+{
+  "stand_skin.name": "The World (OVA)",
+  "stand_skin.desc": "OVA-версия Стенда The World: модель, анимации, значки, звуки и эффекты остановки времени.",
+  "jojo_ripples.ability.punch2": "Удар",
+  "jojo_ripples.skill.punch3": "Третий удар",
+  "jojo_ripples.skill.punch3.desc": "Открывает третий удар в комбинации The World.",
+  "jojo_ripples.skill.punch3.controls": "ЛКМ",
+  "jojo_ripples.ability.punch3": "Удар",
+  "jojo_ripples.skill.punch4": "Четвёртый удар",
+  "jojo_ripples.skill.punch4.desc": "Открывает завершающий удар в комбинации The World.",
+  "jojo_ripples.skill.punch4.controls": "ЛКМ",
+  "jojo_ripples.ability.punch4": "Удар",
+  "jojo_ripples.skill.grab.controls": "Ctrl + ПКМ",
+  "jojo_ripples.skill.grab_finisher": "Добивающий удар из захвата",
+  "jojo_ripples.skill.grab_finisher.desc": "Нанесите мощный завершающий удар удерживаемому противнику.",
+  "jojo_ripples.skill.grab_finisher.controls": "ПКМ, пока противник захвачен"
+}

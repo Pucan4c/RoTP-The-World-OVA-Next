@@ -1,4 +1,17 @@
 {
   "stand_skin.name": "The World (OVA)",
-  "stand_skin.desc": "The OVA design for The World, with its model, textures, ability icons, and sound effects."
+  "stand_skin.desc": "The OVA design for The World, with its model, animations, icons, sounds, and skin-based time-stop effects.",
+  "jojo_ripples.ability.punch2": "Punch",
+  "jojo_ripples.skill.punch3": "Third Punch",
+  "jojo_ripples.skill.punch3.desc": "Unlock a third punch in The World's combo.",
+  "jojo_ripples.skill.punch3.controls": "Left-click",
+  "jojo_ripples.ability.punch3": "Punch",
+  "jojo_ripples.skill.punch4": "Fourth Punch",
+  "jojo_ripples.skill.punch4.desc": "Unlock the final strike in The World's punch combo.",
+  "jojo_ripples.skill.punch4.controls": "Left-click",
+  "jojo_ripples.ability.punch4": "Punch",
+  "jojo_ripples.skill.grab.controls": "Control + right-click",
+  "jojo_ripples.skill.grab_finisher": "Grab Finisher",
+  "jojo_ripples.skill.grab_finisher.desc": "Deliver a powerful finishing punch to the enemy held by The World.",
+  "jojo_ripples.skill.grab_finisher.controls": "Right-click while holding a target"
 }
