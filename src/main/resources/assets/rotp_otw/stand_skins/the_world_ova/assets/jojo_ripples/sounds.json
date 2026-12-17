@@ -1,0 +1,91 @@
+{
+  "stand_summon": {
+    "replace": true,
+    "subtitle": "jojo_ripples.subtitle.stand_summon",
+    "sounds": [
+      "rotp_otw:stand/the_world_ova/otw_summon",
+      "rotp_otw:stand/the_world_ova/otw_summon_2",
+      "rotp_otw:stand/the_world_ova/otw_summon_3"
+    ]
+  },
+  "stand_unsummon": {
+    "replace": true,
+    "subtitle": "jojo_ripples.subtitle.stand_unsummon",
+    "sounds": ["rotp_otw:stand/the_world_ova/otw_unsummon"]
+  },
+  "stand_punch_light": {
+    "replace": true,
+    "subtitle": "jojo_ripples.subtitle.stand_attack_light",
+    "sounds": [
+      "rotp_otw:stand/the_world_ova/otw_punch",
+      "rotp_otw:stand/the_world_ova/otw_punch_2",
+      "rotp_otw:stand/the_world_ova/otw_punch_3",
+      "rotp_otw:stand/the_world_ova/otw_punch_4"
+    ]
+  },
+  "stand_punch_barrage": {
+    "replace": true,
+    "subtitle": "jojo_ripples.subtitle.stand_attack_barrage",
+    "sounds": [
+      {
+        "name": "jojo_ripples:stand_punch_light",
+        "type": "event"
+      }
+    ]
+  },
+  "stand_punch_heavy": {
+    "replace": true,
+    "subtitle": "jojo_ripples.subtitle.stand_attack_strong",
+    "sounds": [
+      "rotp_otw:stand/the_world_ova/otw_punch_heavy",
+      "rotp_otw:stand/the_world_ova/otw_heavy_punch"
+    ]
+  },
+  "stand_punch_heavy_charged": {
+    "replace": true,
+    "subtitle": "jojo_ripples.subtitle.stand_attack_strong",
+    "sounds": [
+      "rotp_otw:stand/the_world_ova/otw_punch_heavy",
+      "rotp_otw:stand/the_world_ova/otw_heavy_punch"
+    ]
+  },
+  "stand_punch_cry": {
+    "replace": true,
+    "subtitle": "jojo_ripples.subtitle.muda",
+    "sounds": [
+      "rotp_otw:stand_user/diova_the_world",
+      "rotp_otw:stand_user/diova_the_world_2"
+    ]
+  },
+  "stand_punch_heavy_cry": {
+    "replace": true,
+    "subtitle": "jojo_ripples.subtitle.muda",
+    "sounds": ["rotp_otw:stand_user/diova_die"]
+  },
+  "stand_barrage_cry": {
+    "replace": true,
+    "subtitle": "jojo_ripples.subtitle.muda_rush",
+    "sounds": [
+      "rotp_otw:stand/the_world_ova/otw_barrage",
+      "rotp_otw:stand/the_world_ova/otw_barrage_2",
+      "rotp_otw:stand_user/diova_barrage"
+    ]
+  },
+  "time_stop": {
+    "replace": true,
+    "sounds": [
+      "rotp_otw:stand/the_world_ova/otw_time_stop",
+      "rotp_otw:stand/the_world_ova/otw_time_stop_2",
+      "rotp_otw:stand/the_world_ova/otw_time_stop_3",
+      "rotp_otw:stand/the_world_ova/otw_time_stop_4"
+    ]
+  },
+  "time_resume": {
+    "replace": true,
+    "sounds": ["rotp_otw:stand/the_world_ova/otw_time_resume"]
+  },
+  "time_stop_blink": {
+    "replace": true,
+    "sounds": ["rotp_otw:stand/the_world_ova/otw_time_stop_blink"]
+  }
+}
