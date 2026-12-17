@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+logoFile="logo.png"
+authors="Pucan4c"
+description='''
+The World from the 1993 JoJo's Bizarre Adventure OVA, ported as a 1.21.1 NeoForge addon for Ripples of the Past.
+This port only includes abilities and presentation features supported by the current Ripples of the Past API.
+'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="${neo_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="jojo_ripples"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
